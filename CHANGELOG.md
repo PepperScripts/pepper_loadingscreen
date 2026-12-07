@@ -4,6 +4,13 @@ Alle nennenswerten Änderungen. Format: [Keep a Changelog](https://keepachangelo
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-07
+
+### Fixed
+
+- Startet wieder auf normalen FiveM-Servern: das Cfx-Paket 1.1.0 verlangte GTA V Enhanced („does not support the current game“) und `server/handover.lua` brach mit „bad binary format“ ab · starts again on regular FiveM servers: the Cfx package 1.1.0 required GTA V Enhanced and `server/handover.lua` failed with “bad binary format”
+- `server/handover.lua` bleibt jetzt offen (nicht verschlüsselt) · `server/handover.lua` is now left open (not encrypted)
+
 ## [1.1.0] - 2026-10-31
 
 ### Added
